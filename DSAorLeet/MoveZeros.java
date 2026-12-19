@@ -2,24 +2,22 @@ import java.util.Arrays;
 
 public class MoveZeros {
 
-  public int[] moveZeros(int[] nums) {
+ public int[] moveZeros(int[] nums) {
+    int i = 0;
 
-        int i = 0;
-
-        for (int j = 0; j < nums.length; j++) {
-
-            if (nums[j] != 0) {
+    for (int j = 0; j < nums.length; j++) {
+        if (nums[j] != 0) {
+            if (i != j) {
                 int temp = nums[i];
                 nums[i] = nums[j];
                 nums[j] = temp;
-
-                i++;
             }
-
+            i++;
         }
-
-        return nums;
     }
+
+    return nums;
+}
 
     private static int passed = 0;
     private static int failed = 0;
