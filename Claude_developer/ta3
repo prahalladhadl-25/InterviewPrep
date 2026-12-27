@@ -1,0 +1,41 @@
+3
+Sampling makes generation non-deterministic.
+The same prompt can return different wording on each run, so testing on exact text is unreliable. This is what evals are built for.
+### **3. Sampling వల్ల Generation అనేది Non-Deterministic (ఒకే విధంగా ఫలితాలు రాకపోవడం) అవుతుంది.**
+
+ఒకే Prompt‌ను AI మోడల్‌కు ప్రతిసారీ పంపించినప్పటికీ, ప్రతి Run‌లో కొద్దిగా భిన్నమైన సమాధానాలు రావచ్చు.
+
+అంటే, ఒకే ప్రశ్నకు ప్రతిసారీ ఒకే పదాలు లేదా ఒకే వాక్య నిర్మాణంతో సమాధానం రావాల్సిన అవసరం లేదు.
+
+దీనికి ప్రధాన కారణం Sampling (సాంప్లింగ్).
+
+**దీని వల్ల ఎదురయ్యే సమస్య ఏమిటి?**
+
+AI ఇచ్చే సమాధానాలను Exact Text ఆధారంగా పరీక్షించడం (Testing) నమ్మదగిన పద్ధతి కాదు.
+
+ఎందుకంటే, సమాధానంలోని పదాలు మారినప్పటికీ, దాని అర్థం మరియు నాణ్యత ఒకే విధంగా ఉండవచ్చు.
+
+**దీనికి పరిష్కారం: Evals (Evaluations)**
+
+Evals అనేవి AI మోడల్ పనితీరును అంచనా వేయడానికి ఉపయోగించే పరీక్షా విధానాలు.
+
+ఉదాహరణకు:
+
+- సమాధానం సరైనదేనా?
+- అవసరమైన సమాచారం ఉందా?
+- Output Format సరిగ్గా ఉందా?
+- మోడల్ ఇచ్చిన సమాధానం మన అవసరాలను తీర్చిందా?
+
+### **చిన్న ఉదాహరణ**
+
+ఒకే Prompt: "What is AI?"
+
+- Run 1: AI is Artificial Intelligence.
+- Run 2: AI refers to Artificial Intelligence.
+- Run 3: Artificial Intelligence enables machines to perform intelligent tasks.
+
+మూడు సమాధానాల్లో పదాలు వేర్వేరుగా ఉన్నప్పటికీ, వాటి ప్రధాన అర్థం ఒకటే.
+
+**ముఖ్యమైన విషయం:**
+
+AI మోడల్‌ను పరీక్షించేటప్పుడు Exact Text సరిపోలిక (Text Matching) కంటే, సమాధానంలోని అర్థం, ఖచ్చితత్వం మరియు నాణ్యతను అంచనా వేయడం ముఖ్యం. ఇందుకోసమే Evals ఉపయోగిస్తారు.
