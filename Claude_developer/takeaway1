@@ -1,0 +1,18 @@
+Tokens are the unit of input, output, and cost.
+Think and budget in tokens rather than words, since that is what the API meters and the context window measures.
+### **Tokens అనేవి Input, Output మరియు Cost (ఖర్చు) కొలిచే ప్రమాణం.**
+
+Words (పదాలు) ఆధారంగా కాకుండా Tokens ఆధారంగా ఆలోచించి, వాటికి అనుగుణంగా Budget (బడ్జెట్) ప్లాన్ చేసుకోవాలి.
+
+ఎందుకంటే AI API ఉపయోగించినప్పుడు, మనం పంపే Input, మోడల్ నుంచి వచ్చే Output మరియు API ఖర్చు అన్నీ Tokens ఆధారంగానే లెక్కించబడతాయి.
+
+అలాగే, మోడల్ యొక్క Context Window కూడా Tokens ఆధారంగానే సమాచార పరిమితిని నిర్ణయిస్తుంది.
+
+**సులభంగా గుర్తుంచుకోండి:**
+
+- **Input Tokens:** AI మోడల్‌కు మనం పంపే సమాచారం.
+- **Output Tokens:** AI మోడల్ మనకు తిరిగి ఇచ్చే సమాధానం.
+- **Cost:** ఉపయోగించిన Tokens ఆధారంగా లెక్కించే ఖర్చు.
+- **Context Window:** AI ఒకేసారి ప్రాసెస్ చేయగల గరిష్ఠ Token పరిమితి.
+
+**ముఖ్యమైన విషయం:** AI APIలలో ఖర్చు మరియు Context Window పరిమితిని సరిగ్గా నిర్వహించాలంటే Words కంటే Tokens‌ను ఆధారంగా చేసుకోవాలి.
