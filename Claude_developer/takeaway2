@@ -1,0 +1,36 @@
+
+The context window is a fixed token budget that holds the whole request at once.
+An oversized input errors before generation, while hitting the ceiling mid-generation returns truncated output with a model_context_window_exceeded stop reason, so managing history is the application's job.
+
+### **Context Window అనేది ఒక నిర్దిష్ట Token పరిమితి. ఇది ఒకేసారి మొత్తం Request‌ను నిల్వ చేస్తుంది.**
+
+AI మోడల్‌కు ఒక నిర్దిష్ట Context Window పరిమితి ఉంటుంది. ఈ పరిమితిలో Input, Conversation History, Instructions మరియు Generation సమయంలో వచ్చే Output Tokens అన్నీ చోటు చేసుకోవాలి.
+
+**రెండు సందర్భాలను గమనించండి:**
+
+**1. Input పరిమితిని మించిపోయినప్పుడు (Oversized Input)**
+
+మనం AI మోడల్‌కు పంపే Input, అందుబాటులో ఉన్న Context Window పరిమితిని మించిపోతే, Text Generation ప్రారంభం కాకముందే Error వస్తుంది.
+
+**2. Generation సమయంలో పరిమితిని చేరుకున్నప్పుడు (Mid-generation)**
+
+AI సమాధానం తయారు చేస్తున్న సమయంలో Context Window పరిమితిని చేరుకుంటే, పూర్తి సమాధానం రాకుండా మధ్యలోనే ఆగిపోతుంది. దీనినే Truncated Output అంటారు.
+
+దీనికి సంబంధించిన Stop Reason:
+
+`model_context_window_exceeded`
+
+### **Application బాధ్యత ఏమిటి?**
+
+ఈ సమస్యలను నివారించడానికి Application తప్పనిసరిగా Conversation Historyని నిర్వహించాలి.
+
+- అవసరం లేని పాత Messages తొలగించాలి.
+- ముఖ్యమైన పాత సమాచారాన్ని Summarize చేయాలి.
+- అవసరమైన Context మాత్రమే మోడల్‌కు పంపాలి.
+- Input మరియు Output Tokens రెండింటికీ తగిన Budget కేటాయించాలి.
+
+**ముఖ్యమైన విషయం:**
+
+Context Window పరిమితిని నిర్వహించడం AI మోడల్ బాధ్యత మాత్రమే కాదు. దానిని ఉపయోగించే Application కూడా బాధ్యత తీసుకోవాలి.
+
+సులభంగా చెప్పాలంటే: **Context Window అనేది ఒక గది లాంటిది. ఆ గదిలో Input, History, Instructions, Output అన్నీ పట్టాలి. స్థలం సరిపోకపోతే పాత సమాచారాన్ని తగ్గించాలి లేదా సంక్షిప్తం చేయాలి.**
