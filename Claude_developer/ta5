@@ -1,0 +1,70 @@
+A developer reaches Claude over a REST API, usually through an SDK.
+Choose between synchronous, streaming, async/await, or batch based on whether a user is waiting and whether the workload is real-time or bulk offline.
+
+### **ఒక Developer, REST API ద్వారా Claude AI మోడల్‌ను యాక్సెస్ చేస్తారు. సాధారణంగా SDK (Software Development Kit) సహాయంతో APIని ఉపయోగిస్తారు.**
+
+Developer తన Application అవసరాన్ని బట్టి నాలుగు రకాల Request విధానాల్లో ఒకదాన్ని ఎంచుకోవచ్చు:
+
+1. **Synchronous**
+2. **Streaming**
+3. **Async/Await**
+4. **Batch**
+
+ఏ విధానాన్ని ఎంచుకోవాలనేది ప్రధానంగా రెండు విషయాలపై ఆధారపడి ఉంటుంది:
+
+- User వెంటనే సమాధానం కోసం వేచి ఉన్నాడా?
+- మన పని Real-time‌లో జరగాలా లేదా Bulk Offline Processing కావాలా?
+
+### **నాలుగు విధానాల వివరణ**
+
+**1. Synchronous (సింక్రోనస్)**
+
+API Request పంపిన తర్వాత Response వచ్చే వరకు Application వేచి ఉంటుంది.
+
+ఉదాహరణ: User ఒక ప్రశ్న అడిగితే, AI సమాధానం ఇచ్చే వరకు వేచి ఉండటం.
+
+**2. Streaming (స్ట్రీమింగ్)**
+
+AI పూర్తి సమాధానం తయారు చేసే వరకు వేచి ఉండకుండా, సమాధానాన్ని చిన్న చిన్న భాగాలుగా (Tokens) వెంటనే పంపిస్తుంది.
+
+ఉదాహరణ: ChatGPTలో సమాధానం ఒక్కసారిగా కాకుండా అక్షరాలు లేదా పదాల రూపంలో క్రమంగా కనిపించడం.
+
+**3. Async/Await (అసింక్రోనస్)**
+
+API Request పూర్తయ్యే వరకు మొత్తం Application ఆగిపోకుండా, ఇతర పనులను కూడా కొనసాగించవచ్చు.
+
+ఉదాహరణ: AI ఒక పనిని ప్రాసెస్ చేస్తున్న సమయంలో Application ఇతర Users Requests‌ను కూడా నిర్వహించడం.
+
+**4. Batch Processing (బ్యాచ్ ప్రాసెసింగ్)**
+
+ఒకేసారి పెద్ద సంఖ్యలో Requests‌ను పంపించి, వాటి ఫలితాలను తర్వాత పొందడం.
+
+ఉదాహరణ: 10,000 Customer Reviews‌ను AI ద్వారా విశ్లేషించడం. ప్రతి User వెంటనే Response కోసం వేచి ఉండాల్సిన అవసరం లేదు.
+
+### **ఏ సందర్భంలో ఏది ఉపయోగించాలి?**
+
+| విధానం      | ఉపయోగించే సందర్భం                     |
+| ----------- | ------------------------------------- |
+| Synchronous | సాధారణ Request-Response               |
+| Streaming   | Real-time Chat Applications           |
+| Async/Await | Background Tasks, Concurrent Requests |
+| Batch       | పెద్ద మొత్తంలో Offline Processing     |
+
+### **సులభమైన ఉదాహరణ**
+
+ఒక E-commerce Application తీసుకుందాం.
+
+- Customer Chatbot → Streaming
+- Product Information Request → Synchronous
+- Background Order Analysis → Async/Await
+- 1 లక్ష Customer Reviews Analysis → Batch
+
+**ముఖ్యమైన విషయం:**
+
+API విధానాన్ని ఎంచుకునేటప్పుడు User Response కోసం వేచి ఉన్నాడా లేదా, అలాగే పని Real-time‌లో జరగాలా లేదా Bulk Offline‌లో జరగాలా అనే అంశాలను పరిగణనలోకి తీసుకోవాలి.
+
+**గుర్తుంచుకోండి:**
+
+- User Waiting → Synchronous / Streaming
+- Background Work → Async/Await
+- Bulk Offline Work → Batch
