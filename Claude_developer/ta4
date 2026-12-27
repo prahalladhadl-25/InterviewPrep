@@ -1,0 +1,38 @@
+Model choice and reasoning mode are separate, composable levers.
+Pick the smallest model and the simplest reasoning and prompting that meet your eval and add capability only where the eval says you need it.
+### **Model Choice మరియు Reasoning Mode అనేవి వేర్వేరు, స్వతంత్రంగా కలిపి ఉపయోగించగల నియంత్రణ సాధనాలు.**
+
+AI Application అభివృద్ధి చేసేటప్పుడు సరైన Model‌ను ఎంచుకోవడం, దానికి ఎంత Reasoning అవసరమో నిర్ణయించడం అనేవి రెండు వేర్వేరు నిర్ణయాలు.
+
+మన అవసరాలకు సరిపోయే చిన్న (Smallest) Model‌ను, సరళమైన (Simplest) Reasoning Mode మరియు Prompting విధానంతో ప్రారంభించాలి.
+
+తర్వాత Evals (Evaluation Tests) ద్వారా మోడల్ పనితీరును పరీక్షించాలి.
+
+ఎక్కడైతే మోడల్ ఆశించిన ఫలితాలను ఇవ్వలేకపోతుందో, అక్కడ మాత్రమే అదనపు Capability (సామర్థ్యం) జోడించాలి.
+
+**దీని అర్థం ఏమిటి?**
+
+1. **Model Choice:** మన పనికి సరిపోయే AI Model‌ను ఎంచుకోవాలి.
+2. **Reasoning Mode:** సమస్యను పరిష్కరించడానికి ఎంత ఆలోచనా సామర్థ్యం అవసరమో నిర్ణయించాలి.
+3. **Prompting:** అవసరమైన Instructions మరియు Examples మాత్రమే ఇవ్వాలి.
+4. **Evals:** మోడల్ పనితీరును పరీక్షించాలి.
+5. **Add Capability:** పరీక్షల్లో లోపాలు కనిపించినప్పుడు మాత్రమే అదనపు సామర్థ్యాలను జోడించాలి.
+
+### **ఉదాహరణ**
+
+ఒక Customer Support AI తయారు చేస్తున్నామని అనుకుందాం.
+
+- సాధారణ ప్రశ్నలకు Small Model సరిపోవచ్చు.
+- క్లిష్టమైన ప్రశ్నలకు ఎక్కువ Reasoning అవసరం కావచ్చు.
+- కొన్ని సందర్భాల్లో సరైన Examples ఇవ్వడం ద్వారా మెరుగైన ఫలితాలు పొందవచ్చు.
+- Evals ద్వారా పనితీరు మెరుగుపడిందో లేదో నిర్ధారించుకోవచ్చు.
+
+**ముఖ్యమైన విషయం:**
+
+ప్రతి పనికీ అత్యంత పెద్ద Model లేదా అత్యధిక Reasoning అవసరం లేదు.
+
+మన అవసరాలను తీర్చగల అతి చిన్న Model మరియు సరళమైన Reasoning‌తో ప్రారంభించి, Evals సూచించిన చోట మాత్రమే అదనపు సామర్థ్యాలను జోడించాలి.
+
+**సులభంగా గుర్తుంచుకోండి:**
+
+*Start Simple → Run Evals → Identify Gaps → Add Capability Where Needed.*
